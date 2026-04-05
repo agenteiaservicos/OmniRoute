@@ -1,12 +1,9 @@
-name: Build and Publish Docker Image
+name: Z-Docker-Build-Push
 
 on:
   push:
-    branches:
-      - main
-      - release/**
-      - fix/**
-      - bugfix/**
+    branches: ["*"]
+  workflow_dispatch:
 
 env:
   REGISTRY: ghcr.io
